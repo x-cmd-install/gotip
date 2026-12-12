@@ -44,12 +44,20 @@ Total: **5,360** lines of code across **39** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-12 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last180d | 2026-06-14 | 5 | 0 | 0 | 0 | 0 | 61 |
-| 360d | 2025-12-16 | 8 | 0 | 0 | 0 | 0 | 87 |
-| last720d | 2024-12-21 | 18 | 0 | 0 | 2 | 0 | 219 |
+| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-13 | 0 | 0 | 0 | 0 | 0 | 1 |
+| 90d | 2026-09-13 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last180d | 2026-06-15 | 5 | 0 | 0 | 0 | 0 | 61 |
+| 360d | 2025-12-17 | 8 | 0 | 0 | 0 | 0 | 87 |
+| last720d | 2024-12-22 | 18 | 0 | 0 | 2 | 0 | 219 |
+
+## Distribution status
+
+Reported by **5** distros on [repology.org](https://repology.org/project/gotip). **3** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.10.2` | ✅ latest |
 
 ## Improve this data
 
@@ -60,4 +68,4 @@ Install metadata for gotip lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:20:18Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:25:41Z._
