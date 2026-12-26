@@ -54,3 +54,15 @@
     - yiyu@yiyuzhou.io
   licenses:
     - MIT
+- repo: vaur
+  srcname: gotip
+  binname: gotip
+  visiblename: gotip
+  version: 0.10.2
+  origversion: 0.10.2-1
+  status: newest
+  summary: Interactive picker for running Go tests
+  maintainers:
+    - ahp@aur
+  licenses:
+    - MIT
